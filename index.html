@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="fr" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FANOMPOANA — Baiboly sy Fihirana Advantista &amp; Projection</title>
+  <meta name="description"
+    content="FANOMPOANA : application desktop gratuite pour le culte et l'étude personnelle. Bible en 6 traductions, Fihirana Adventiste, projection multi-écran, comparaison côte à côte, télécommande smartphone et sortie OBS." />
+  <link rel="icon" type="image/jpeg" href="assets/logo-fanompoana.jpg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <img src="assets/logo-fanompoana.jpg" alt="Logo FANOMPOANA" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">FANOMPOANA</span>
+          <span class="brand-sub" data-i18n="brandSub">Baiboly sy Fihirana</span>
+        </div>
+      </a>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+        <a href="#fonctionnalites" data-i18n="navFeatures">Fonctionnalités</a>
+        <a href="#apercus" data-i18n="navScreenshots">Aperçus</a>
+        <a href="#demos" data-i18n="navDemos">Démos</a>
+        <a href="#telecharger" data-i18n="navDownload">Télécharger</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="menu-toggle" class="btn-icon menu-toggle" aria-label="Ouvrir le menu"
+          aria-controls="main-nav" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+        <button type="button" id="theme-toggle" class="btn-icon" aria-label="Changer de thème" title="Clair / Sombre">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+        </button>
+
+        <label class="sr-only" for="lang-select">Langue</label>
+        <select id="lang-select" class="lang-select" aria-label="Langue">
+          <option value="fr" selected>FR</option>
+          <option value="mg">MG</option>
+          <option value="en">EN</option>
+        </select>
+
+        <a href="#telecharger" class="btn btn-primary btn-sm" data-i18n="ctaHeader">
+          Télécharger
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill-badge">
+            <span class="dot"></span>
+            <span data-i18n="heroBadge">v2.0 · Windows 10/11 (64-bit) · 100 % Hors-ligne</span>
+          </div>
+          <h1 data-i18n="heroTitle">
+            La Parole, les cantiques et la projection d'église, enfin unifiés.
+          </h1>
+          <p class="hero-desc" data-i18n="heroDesc">
+            FANOMPOANA réunit 6 traductions bibliques (dont l'Hébreu), l'ensemble du Fihirana
+            Advantista, la projection multi-écran en 1 clic, la comparaison côte à côte, la
+            télécommande smartphone et l'audio hors-ligne.
+          </p>
+          <div class="hero-buttons">
+            <a id="hero-setup-link" href="#telecharger" class="btn btn-primary btn-lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span data-i18n="heroDownload">Télécharger pour Windows</span>
+            </a>
+            <a href="#demos" class="btn btn-outline btn-lg" data-i18n="heroDemoBtn">
+              Voir la démo vidéo
+            </a>
+          </div>
+          <p class="hero-meta" data-i18n="heroMeta">
+            Gratuit · Aucune installation requise en version Portable · Développé par Toky Hénoc
+          </p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="window-frame">
+            <img src="assets/hero.png" alt="Interface principale FANOMPOANA — Baiboly et Régie Live"
+              class="hero-screenshot" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="fonctionnalites" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="featuresTitle">Conçu pour le culte et l'étude personnelle</h2>
+          <p data-i18n="featuresSub">
+            Une interface claire et rapide, pensée pour les techniciens de régie, les prédicateurs
+            et les familles.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+              </svg>
+            </div>
+            <h3 data-i18n="feat1Title">Baiboly en 6 traductions</h3>
+            <p data-i18n="feat1Desc">
+              MG65, DIEM, KJV, LSG, BDM et Hébreu (RTL). Recherche plein texte FTS5 instantanée,
+              surlignage 5 couleurs, favoris et export image PNG.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <path d="M12 3v18" />
+              </svg>
+            </div>
+            <h3 data-i18n="feat2Title">Projection comparée flexible</h3>
+            <p data-i18n="feat2Desc">
+              Activez « Comparer » pour projeter 2 à 4 versions ensemble, côte à côte
+              (Gauche / Droite) ou empilées (Haut / Bas).
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 18V5l12-2v13" />
+                <circle cx="6" cy="18" r="3" />
+                <circle cx="18" cy="16" r="3" />
+              </svg>
+            </div>
+            <h3 data-i18n="feat3Title">Fihirana &amp; Transposition</h3>
+            <p data-i18n="feat3Desc">
+              Cantiques Malagasy, Français, Anglais, Hiran'ny Ankizy et catégories personnalisées.
+              Recherche par paroles, transposition de tonalité et feuille PDF.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
+            </div>
+            <h3 data-i18n="feat4Title">Projection 1-clic &amp; Formatage direct</h3>
+            <p data-i18n="feat4Desc">
+              Choisissez le verset ou le chant et cliquez sur « Ouvrir la projection ». Police,
+              taille, gras, alignement et espacement accessibles directement comme dans Word.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+                <line x1="12" y1="18" x2="12.01" y2="18" />
+              </svg>
+            </div>
+            <h3 data-i18n="feat5Title">Télécommande Smartphone &amp; OBS</h3>
+            <p data-i18n="feat5Desc">
+              Contrôlez la projection en Wi-Fi depuis un téléphone via QR Code. Sortie Browser
+              Source intégrée pour OBS Studio (transparent ou fond vert).
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+              </svg>
+            </div>
+            <h3 data-i18n="feat6Title">Audio hors-ligne &amp; Culte complet</h3>
+            <p data-i18n="feat6Desc">
+              Téléchargement audio par catégorie, Programme du culte par glisser-déposer,
+              diaporamas Tetikasa, plans de lecture et sauvegarde chiffrée AES-256-GCM.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots Gallery -->
+    <section id="apercus" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="screensTitle">Aperçu de l'interface</h2>
+          <p data-i18n="screensSub">
+            Thème clair apaisant par défaut, thème sombre pour la régie en salle obscure.
+          </p>
+        </div>
+
+        <div class="gallery-tabs" role="tablist" aria-label="Captures d'écran">
+          <button type="button" class="tab-btn active" data-shot="assets/baiboly-light.png"
+            data-caption="Baiboly — Navigation rapide, formatage direct et Régie Live">
+            Baiboly
+          </button>
+          <button type="button" class="tab-btn" data-shot="assets/compare-projection.png"
+            data-caption="Comparer — Projection Gauche/Droite ou Haut/Bas">
+            Projection Comparée
+          </button>
+          <button type="button" class="tab-btn" data-shot="assets/fihirana-light.png"
+            data-caption="Fihirana — Strophes, refrain, transposition et PDF">
+            Fihirana
+          </button>
+          <button type="button" class="tab-btn" data-shot="assets/settings-dark.png"
+            data-caption="Mode Sombre — Paramètres d'affichage et fonds de scène">
+            Mode Sombre
+          </button>
+          <button type="button" class="tab-btn" data-shot="assets/stage-logo.jpg"
+            data-caption="Bannière de scène FANOMPOANA (écran Logo / Fond intégré)">
+            Écran Logo
+          </button>
+        </div>
+
+        <div class="gallery-stage">
+          <button type="button" id="gallery-zoom-btn" class="gallery-image-wrap" aria-label="Agrandir l'aperçu">
+            <img id="gallery-active-img" src="assets/baiboly-light.png" alt="Aperçu FANOMPOANA" />
+          </button>
+          <p id="gallery-caption" class="gallery-caption">
+            Baiboly — Navigation rapide, formatage direct et Régie Live
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Demos Section (YouTube-ready) -->
+    <section id="demos" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="demosTitle">Démos vidéo</h2>
+          <p data-i18n="demosSub">
+            Découvrez FANOMPOANA en action : prise en main rapide, projection en église et
+            télécommande mobile.
+          </p>
+        </div>
+
+        <div class="demo-layout">
+          <div class="demo-player-card">
+            <div id="youtube-container" class="youtube-slot">
+              <!-- Replaced automatically by script.js when SITE_CONFIG.youtubeDemoUrl is provided -->
+              <div class="demo-placeholder">
+                <img src="assets/stage-logo.jpg" alt="Bannière vidéo FANOMPOANA" class="demo-placeholder-bg" />
+                <div class="demo-placeholder-overlay">
+                  <div class="play-badge" aria-hidden="true">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                      <polygon points="6 3 20 12 6 21 6 3" />
+                    </svg>
+                  </div>
+                  <span class="coming-tag" data-i18n="demoComingTag">YouTube · Bientôt disponible</span>
+                  <h3 data-i18n="demoComingTitle">Vidéo de démonstration en cours de publication</h3>
+                  <p data-i18n="demoComingDesc">
+                    La présentation complète sera publiée très prochainement sur YouTube et visible
+                    directement ici.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="demo-chapters">
+            <h3 data-i18n="demoChaptersTitle">Au programme de la démo</h3>
+            <ul class="chapter-list">
+              <li>
+                <span class="chap-num">01</span>
+                <div>
+                  <strong data-i18n="chap1Title">Recherche biblique &amp; Comparaison</strong>
+                  <p data-i18n="chap1Desc">
+                    Raccourcis clavier, navigation instantanée et projection Gauche/Droite ou
+                    Haut/Bas.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="chap-num">02</span>
+                <div>
+                  <strong data-i18n="chap2Title">Cantiques &amp; Régie en 1 clic</strong>
+                  <p data-i18n="chap2Desc">
+                    Touche R pour le refrain, mise en forme directe style Word et bouton Ouvrir la
+                    projection.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="chap-num">03</span>
+                <div>
+                  <strong data-i18n="chap3Title">Télécommande Smartphone &amp; OBS</strong>
+                  <p data-i18n="chap3Desc">
+                    Connexion par QR Code sur le réseau local et incrustation vidéo pour le direct.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="telecharger" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="dlTitle">Télécharger FANOMPOANA v2.0</h2>
+          <p data-i18n="dlSub">
+            Choisissez la version adaptée à votre ordinateur Windows 10 ou Windows 11 (64-bit).
+          </p>
+        </div>
+
+        <div class="download-grid">
+          <div class="download-card download-card-featured">
+            <div class="dl-tag" data-i18n="dlRec">Recommandé</div>
+            <h3 data-i18n="dlSetupTitle">Installateur Windows (Setup)</h3>
+            <p class="dl-file">FANOMPOANA-Setup-2.0.0.exe · ~182 Mo</p>
+            <p data-i18n="dlSetupDesc">
+              Installe l'application avec raccourcis Bureau et Menu Démarrer. Conserve vos données
+              personnelles lors des mises à jour.
+            </p>
+            <a id="dl-setup-btn"
+              href="https://drive.google.com/file/d/1pQjz-12hJTu79lfPU_ZtqvkUGg24FLE9/view?usp=drive_link"
+              class="btn btn-primary btn-lg btn-block">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span data-i18n="dlSetupCta">Télécharger l'Installateur</span>
+            </a>
+          </div>
+
+          <div class="download-card">
+            <div class="dl-tag dl-tag-muted" data-i18n="dlPortBadge">Sans installation</div>
+            <h3 data-i18n="dlPortTitle">Version Portable</h3>
+            <p class="dl-file">FANOMPOANA-Portable-2.0.0.exe · ~182 Mo</p>
+            <p data-i18n="dlPortDesc">
+              Exécutable autonome prêt à lancer depuis n'importe quel dossier ou clé USB, idéal
+              pour l'ordinateur de l'église.
+            </p>
+            <a id="dl-portable-btn"
+              href="https://drive.google.com/file/d/1TVlr5owTpKvPeGIC8k91cPIhKdiHN47i/view?usp=drive_link"
+              class="btn btn-outline btn-lg btn-block">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span data-i18n="dlPortCta">Télécharger la version Portable</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="req-box">
+          <strong data-i18n="reqTitle">Configuration requise :</strong>
+          <span data-i18n="reqDesc">
+            Windows 10 / 11 (64-bit) · 4 Go RAM minimum · 500 Mo d'espace libre · Fonctionne
+            entièrement sans connexion Internet après téléchargement.
+          </span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-fanompoana.jpg" alt="FANOMPOANA" class="footer-logo" />
+        <div>
+          <strong>FANOMPOANA</strong>
+          <p data-i18n="footerAuthor">Développé par Toky Hénoc</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="mailto:toky.services@gmail.com">toky.services@gmail.com</a>
+        <a href="tel:+261340145052">+261 34 01 450 52</a>
+        <a href="https://wa.me/261340145052" target="_blank" rel="noopener noreferrer">
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Aperçu agrandi">
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Fermer">&times;</button>
+    <img id="lightbox-img" src="" alt="Aperçu agrandi" />
+    <p id="lightbox-cap" class="lightbox-cap"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
