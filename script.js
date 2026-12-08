@@ -2,9 +2,9 @@
 const SITE_CONFIG = {
   youtubeDemoUrl: '',
   setupDownloadUrl:
-    'https://drive.google.com/file/d/1YYbfIjxAV111tIDqZayDtssa9Xhg0rqb/view?usp=drive_link',
+    'https://drive.google.com/file/d/1ozHqa-u_5Ud8Y3C0ndmw0b7nludq8ouA/view?usp=drive_link',
   portableDownloadUrl:
-    'https://drive.google.com/file/d/1YI0k8kttgpwb0HobhZnSpnKSFCvaa40q/view?usp=drive_link'
+    'https://drive.google.com/file/d/1xBzj8k2z1oiFvQIzNZoilh-eg1E_Yd9w/view?usp=drive_link'
 };
 
 const TRANSLATIONS = {
