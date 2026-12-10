@@ -1,6 +1,6 @@
 // Central configuration: paste your YouTube demo link or update release download URLs here.
 const SITE_CONFIG = {
-  youtubeDemoUrl: '',
+  youtubeDemoUrl: 'https://youtu.be/girPtrstvwo',
   setupDownloadUrl:
     'https://drive.google.com/file/d/1NbfSKifLJ7zaPC7fSfjxLMWbZgZkffC5/view?usp=drive_link',
   portableDownloadUrl:
@@ -48,10 +48,10 @@ const TRANSLATIONS = {
     demosTitle: 'Démos vidéo',
     demosSub:
       'Découvrez FANOMPOANA en action : prise en main rapide, projection en église et télécommande mobile.',
-    demoComingTag: 'YouTube · Bientôt disponible',
-    demoComingTitle: 'Vidéo de démonstration en cours de publication',
+    demoComingTag: 'YouTube · Tutoriel complet',
+    demoComingTitle: 'FANOMPOANA : le logiciel complet pour votre église',
     demoComingDesc:
-      'La présentation complète sera publiée très prochainement sur YouTube et visible directement ici.',
+      'Découvrez la projection, la Bible, les cantiques, la télécommande et OBS dans cette présentation complète.',
     demoChaptersTitle: 'Au programme de la démo',
     chap1Title: 'Recherche biblique & Comparaison',
     chap1Desc:
@@ -116,9 +116,9 @@ const TRANSLATIONS = {
     screensSub: 'Endrika mazava tsara amin’ny antoandro, maizina mahazo aina amin’ny hariva.',
     demosTitle: 'Vidéo démo',
     demosSub: 'Jereo ny fampiasana ny FANOMPOANA amin’ny fanompoam-pivavahana.',
-    demoComingTag: 'YouTube · Ho avy tsy ho ela',
-    demoComingTitle: 'Eo am-panamboarana ny vidéo fanazavana',
-    demoComingDesc: 'Havoaka ato ho ato ao amin’ny YouTube ny démo feno ary hiseho mivantana eto.',
+    demoComingTag: 'YouTube · Tutorial feno',
+    demoComingTitle: 'FANOMPOANA : rindranasa feno ho an’ny fiangonana',
+    demoComingDesc: 'Hitanareo ny projection, Baiboly, fihirana, télécommande ary OBS ato amin’ity fanazavana feno ity.',
     demoChaptersTitle: 'Izay ho hita ao amin’ny démo',
     chap1Title: 'Fikarohana Baiboly & Fampitahana',
     chap1Desc: 'Fikarohana haingana sy projection Ankavia/Ankavanana na Ambony/Ambany.',
@@ -178,10 +178,10 @@ const TRANSLATIONS = {
     screensSub: 'Calm light theme by default, tailored dark theme for dim projection booths.',
     demosTitle: 'Video Demos',
     demosSub: 'See FANOMPOANA in action: quick setup, church projection, and mobile remote.',
-    demoComingTag: 'YouTube · Coming Soon',
-    demoComingTitle: 'Demo video will be published shortly',
+    demoComingTag: 'YouTube · Full Tutorial',
+    demoComingTitle: 'FANOMPOANA: the complete church software',
     demoComingDesc:
-      'A complete walkthrough will be uploaded to YouTube soon and embedded right here.',
+      'Explore projection, Bible study, hymnals, mobile remote control, and OBS in this complete walkthrough.',
     demoChaptersTitle: 'What will be covered',
     chap1Title: 'Bible Search & Split Comparison',
     chap1Desc: 'Keyboard navigation and Left/Right or Top/Bottom multi-version projection.',
@@ -242,7 +242,10 @@ function initSite() {
   const videoId = extractYouTubeId(SITE_CONFIG.youtubeDemoUrl);
   const ytContainer = document.getElementById('youtube-container');
   if (videoId && ytContainer) {
-    ytContainer.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${videoId}" title="FANOMPOANA Démo YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+    const embedUrl = new URL(`https://www.youtube-nocookie.com/embed/${videoId}`);
+    const origin = window.location.origin;
+    if (origin && origin !== 'null') embedUrl.searchParams.set('origin', origin);
+    ytContainer.innerHTML = `<iframe src="${embedUrl.href}" title="FANOMPOANA : le logiciel complet pour votre église" loading="lazy" referrerpolicy="origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
   }
 
   // Theme toggle
