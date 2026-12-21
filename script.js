@@ -2,9 +2,9 @@
 const SITE_CONFIG = {
   youtubeDemoUrl: 'https://youtu.be/girPtrstvwo',
   setupDownloadUrl:
-    'https://drive.google.com/file/d/1NbfSKifLJ7zaPC7fSfjxLMWbZgZkffC5/view?usp=drive_link',
+    'https://drive.google.com/file/d/1-fFWVgqM7LB3v-l9I7Fe4mjGLSOJ2b-W/view?usp=drive_link',
   portableDownloadUrl:
-    'https://drive.google.com/file/d/1_PpCyDEcOLDTri7i17vtmUrDl2_RqLPU/view?usp=drive_link'
+    'https://drive.google.com/file/d/1vt4abFSd8sRkALwzoNyX43txVZUkV1le/view?usp=drive_link'
 };
 
 const TRANSLATIONS = {
@@ -43,6 +43,10 @@ const TRANSLATIONS = {
     feat6Title: 'Audio hors-ligne & Culte complet',
     feat6Desc:
       'Téléchargement audio par catégorie, Programme du culte par glisser-déposer, diaporamas Tetikasa, plans de lecture et sauvegarde chiffrée AES-256-GCM.',
+    feat7Tag: 'Nouvelle fonctionnalité',
+    feat7Title: "3 ouvrages d'Ellen G. White",
+    feat7Desc:
+      "Ilay Fitiavana Mandresy · Patriarika sy Mpaminany · Ny Dia eo amin'i Kristy. Trois ouvrages disponibles et prêts à projeter.",
     screensTitle: "Aperçu de l'interface",
     screensSub: 'Thème clair apaisant par défaut, thème sombre pour la régie en salle obscure.',
     demosTitle: 'Démos vidéo',
@@ -112,6 +116,10 @@ const TRANSLATIONS = {
     feat6Title: 'Audio offline & Fandaharana',
     feat6Desc:
       'Fampidinana audio, Fandaharana fanompoam-pivavahana, Tetikasa, fandaharana mamaky Baiboly ary sync voaaro AES-256-GCM.',
+    feat7Tag: 'Fampiasa vaovao',
+    feat7Title: 'Boky Ellen G. White 3',
+    feat7Desc:
+      "Ilay Fitiavana Mandresy · Patriarika sy Mpaminany · Ny Dia eo amin'i Kristy. Vonona hikarohana sy hampiseho.",
     screensTitle: 'Endriky ny rindranasa',
     screensSub: 'Endrika mazava tsara amin’ny antoandro, maizina mahazo aina amin’ny hariva.',
     demosTitle: 'Vidéo démo',
@@ -174,6 +182,10 @@ const TRANSLATIONS = {
     feat6Title: 'Offline Audio & Service Planner',
     feat6Desc:
       'Category audio downloads, drag-and-drop service planner, Tetikasa slides, reading plans, and AES-256-GCM encrypted backup.',
+    feat7Tag: 'New feature',
+    feat7Title: '3 Ellen G. White books',
+    feat7Desc:
+      "Ilay Fitiavana Mandresy · Patriarika sy Mpaminany · Ny Dia eo amin'i Kristy. Available now and ready to search and project.",
     screensTitle: 'Interface Preview',
     screensSub: 'Calm light theme by default, tailored dark theme for dim projection booths.',
     demosTitle: 'Video Demos',

@@ -523,6 +523,26 @@ select:focus-visible {
   transform: scale(1.35);
 }
 
+.feature-card-new {
+  border-color: color-mix(in srgb, var(--accent) 28%, var(--border));
+  background:
+    linear-gradient(145deg, color-mix(in srgb, var(--accent) 7%, var(--surface)), var(--surface));
+}
+
+.feature-new-tag {
+  display: inline-flex;
+  align-items: center;
+  margin: -1px 0 12px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
 .feature-icon {
   display: inline-flex;
   width: 48px;
