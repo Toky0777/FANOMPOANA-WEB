@@ -5,7 +5,7 @@
 
   const versets = {
     fr: ['« Ce n’est ni par la puissance ni par la force, mais c’est par mon esprit, dit l’Éternel des armées. »', 'Zacharie 4:6'],
-    mg: ['« Tsy amin’ny herin’ny miaramila, na amin’ny tanjaka, fa amin’ny Fanahiko, hoy Jehovah, Tompon’ny maro. »', 'Zakaria 4:6'],
+    mg: ['« Tsy amin-kery na amim-pahatanjahana, fa amin’ny Fanahiko, hoy Jehovah, Tompon’ny maro. »', 'Zakaria 4:6'],
     en: ['“Not by might, nor by power, but by my spirit, saith the Lord of hosts.”', 'Zechariah 4:6']
   };
   hero.insertAdjacentHTML('afterend', '<blockquote class="verse"><p></p><cite></cite></blockquote>');
